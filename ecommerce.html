@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Opportunities | Skillist</title>
+    <link rel="stylesheet" href="ecommerce.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="brand">Skillist</div>
+    <ul>
+        <li onclick="location.href='index.html'">Home</li>
+        <li>Ecommerce</li>
+        <li onclick="location.href='index.html'">Services</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="ecom-hero">
+    <h1>Start Your Ecommerce Journey!</h1>
+    <p>Explore opportunities in online selling, dropshipping, and digital store management. Start earning with your skills today!</p>
+</section>
+
+<!-- Cards + Side Form -->
+<section class="ecom-main">
+    <div class="cards">
+        <div class="card">
+            <h3>Online Store Setup</h3>
+            <p>Launch your online store with a professional look and easy checkout. Get your business online fast.</p>
+        </div>
+        <div class="card">
+            <h3>Dropshipping</h3>
+            <p>Sell products without inventory. Start dropshipping and earn from anywhere in the world.</p>
+        </div>
+        <div class="card">
+            <h3>Product Photography</h3>
+            <p>Create stunning visuals for products. High-quality images boost sales and credibility.</p>
+        </div>
+        <div class="card">
+            <h3>Store Marketing</h3>
+            <p>Run campaigns and optimize sales. Reach customers with digital marketing strategies.</p>
+        </div>
+    </div>
+
+    <div class="ecom-form">
+        <h2>Apply Now</h2>
+        <form id="ecomForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="tel" name="number" placeholder="Phone Number" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <select name="interested" required>
+                <option value="">Are you interested?</option>
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+            <textarea name="message" placeholder="Message / Notes"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <div id="ecomThanks" class="hidden">
+            <h3>Thanks for your submission!</h3>
+            <p>Our team will contact you soon.</p>
+        </div>
+    </div>
+</section>
+
+<script src="ecommerce.js"></script>
+</body>
+</html>

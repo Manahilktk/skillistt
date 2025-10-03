@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic Designing Opportunities | Skillist</title>
+    <link rel="stylesheet" href="graphics.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="brand">Skillist</div>
+    <ul>
+        <li onclick="location.href='index.html'">Home</li>
+        <li>Graphic Designing</li>
+        <li onclick="location.href='index.html'">Services</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="graphics-hero">
+    <h1>Unleash Your Creativity in Graphic Designing!</h1>
+    <p>Design logos, banners, social media visuals, and more. Get real opportunities to showcase your creativity and earn online.</p>
+</section>
+
+<!-- Cards + Side Form -->
+<section class="graphics-main">
+    <div class="cards">
+        <div class="card">
+            <h3>Logo Design</h3>
+            <p>Create stunning logos that define brands. Make businesses memorable with your designs.</p>
+        </div>
+        <div class="card">
+            <h3>Social Media Graphics</h3>
+            <p>Design engaging posts and banners for social media. Increase visibility and engagement.</p>
+        </div>
+        <div class="card">
+            <h3>Marketing Materials</h3>
+            <p>Flyers, brochures, posters – create materials that communicate messages effectively.</p>
+        </div>
+        <div class="card">
+            <h3>Illustrations</h3>
+            <p>Bring ideas to life with creative illustrations. Make visuals that capture attention.</p>
+        </div>
+    </div>
+
+    <div class="graphics-form">
+        <h2>Apply Now</h2>
+        <form id="graphicsForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="tel" name="number" placeholder="Phone Number" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <select name="interested" required>
+                <option value="">Are you interested?</option>
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+            <textarea name="message" placeholder="Message / Notes"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <div id="graphicsThanks" class="hidden">
+            <h3>Thanks for your submission!</h3>
+            <p>Our team will contact you soon.</p>
+        </div>
+    </div>
+</section>
+
+<script src="graphics.js"></script>
+</body>
+</html>

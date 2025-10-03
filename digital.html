@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketing Opportunities | Skillist</title>
+    <link rel="stylesheet" href="digital.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="brand">Skillist</div>
+    <ul>
+        <li onclick="location.href='index.html'">Home</li>
+        <li>Digital Marketing</li>
+        <li onclick="location.href='index.html'">Services</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="digital-hero">
+    <h1>Boost Your Career in Digital Marketing!</h1>
+    <p>Learn social media marketing, SEO, PPC, and content strategy. Get real opportunities to grow and earn online!</p>
+</section>
+
+<!-- Cards + Side Form -->
+<section class="digital-main">
+    <div class="cards">
+        <div class="card">
+            <h3>Social Media Marketing</h3>
+            <p>Manage campaigns, grow audiences, and boost brand visibility across platforms.</p>
+        </div>
+        <div class="card">
+            <h3>Search Engine Optimization</h3>
+            <p>Optimize websites to rank higher on search engines and attract organic traffic.</p>
+        </div>
+        <div class="card">
+            <h3>Pay-Per-Click (PPC)</h3>
+            <p>Create ad campaigns that convert and generate revenue efficiently.</p>
+        </div>
+        <div class="card">
+            <h3>Content Strategy</h3>
+            <p>Develop engaging content plans that increase engagement and customer retention.</p>
+        </div>
+    </div>
+
+    <div class="digital-form">
+        <h2>Apply Now</h2>
+        <form id="digitalForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="tel" name="number" placeholder="Phone Number" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <select name="interested" required>
+                <option value="">Are you interested?</option>
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+            <textarea name="message" placeholder="Message / Notes"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <div id="digitalThanks" class="hidden">
+            <h3>Thanks for your submission!</h3>
+            <p>Our team will contact you soon.</p>
+        </div>
+    </div>
+</section>
+
+<script src="digital.js"></script>
+</body>
+</html>
